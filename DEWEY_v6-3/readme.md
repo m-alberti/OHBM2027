@@ -1,4 +1,4 @@
-# DEWEY v6 (D(E)W(E)Y) — diffusion MRI preprocessing and scalar-map pipeline
+# DEWEY v6 (D(E)W(E)Y) — diffusion MRI preprocessing
 
 DEWEY is a Python/Bash pipeline for preprocessing and modelling multi-block diffusion-weighted imaging (DWI) data. It was written for the SWEEP2 study (repeated within-subject DWI over two sessions, three consecutive acquisition blocks per session) and is used to quantify spatiotemporal scanner signal drift and its effect on DTI, DKI/MSDKI and NODDI scalar maps.
 
